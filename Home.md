@@ -19,7 +19,7 @@ Bones provides you the freedom of creating concise skeletons that will fit your 
 
 Day            | Night
 :-------------------------:|:-------------------------:
-![](https://github.com/EudyContreras/Skeleton-Bones/blob/development/media/gifs/demo_full_day.gif)  |  ![](https://github.com/EudyContreras/Skeleton-Bones/blob/development/media/gifs/demo_full_night.gif)
+![](https://github.com/EudyContreras/Skeleton-Bones/blob/master/media/gifs/demo_full_day.gif)  |  ![](https://github.com/EudyContreras/Skeleton-Bones/blob/master/media/gifs/demo_full_night.gif)
 
 <br/>
 
