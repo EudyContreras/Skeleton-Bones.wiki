@@ -1,4 +1,4 @@
-![dev nation banner](https://github.com/EudyContreras/Skeleton-Bones/blob/master/media/images/android_dev_nation_banner_orig.png)
+[![Dev Nation Banner](https://github.com/EudyContreras/Skeleton-Bones/blob/master/media/images/android_dev_nation_banner_orig.png)](https://medium.com/android-dev-nation)
 <div align="center">
 
 [![](https://jitpack.io/v/EudyContreras/Skeleton-Bones.svg)](https://jitpack.io/#EudyContreras/Skeleton-Bones)
