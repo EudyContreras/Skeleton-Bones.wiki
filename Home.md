@@ -3,7 +3,7 @@
 
 [![](https://jitpack.io/v/EudyContreras/Skeleton-Bones.svg)](https://jitpack.io/#EudyContreras/Skeleton-Bones)
 [![License: ISC](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/ISC)
-
+[![Dev-Site](https://github.com/EudyContreras/Skeleton-Bones/blob/master/media/media/badge_simple.svg)](https://medium.com/android-dev-site)
 
 # Welcome to the Bones wiki!
 
