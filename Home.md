@@ -1,9 +1,10 @@
-[![Dev Nation Banner](https://github.com/EudyContreras/Skeleton-Bones/blob/master/media/images/android_dev_site_banner.png)](https://medium.com/android-dev-site)
+[![Dev Site Banner](https://github.com/EudyContreras/Skeleton-Bones/blob/master/media/images/android_dev_nation_banner.png)](https://medium.com/android-dev-nation)
+ > **Android Developer Nation** is a developer driven community dedicated to sharing high quality resources and libraries. At dev-nation the goal is to push the boundaries of the android platform and deliver top of the line and completely open source libraries and resources for the android community. If you can sing our anthem and would like to contribute, you are more than welcome. 🏆
+ > ***"By developers for developers"*** 
 <div align="center">
 
-[![](https://jitpack.io/v/EudyContreras/Skeleton-Bones.svg)](https://jitpack.io/#EudyContreras/Skeleton-Bones)
+[![Release](https://img.shields.io/github/v/release/EudyContreras/Skeleton-Bones)](https://github.com/EudyContreras/Skeleton-Bones/releases)
 [![License: ISC](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/ISC)
-[![Dev-Site](https://github.com/EudyContreras/Skeleton-Bones/blob/master/media/badge_simple.svg)](https://medium.com/android-dev-site)
 
 # Welcome to the Bones wiki!
 
